@@ -323,7 +323,11 @@ Yes, in either of two ways:
 
 ## Demo
 
-▶️ **[Watch the 70-second demo](docs/myflow-demo.mp4)**
+
+
+https://github.com/user-attachments/assets/0cf4cb1a-8cce-472b-83f5-bbd2677797a7
+
+
 
 ---
 
