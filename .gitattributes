@@ -1,0 +1,5 @@
+# Keep the app byte-for-byte identical on every OS: the skill checks its SHA-256.
+skill/myflow/assets/myflow.html binary
+*.zip binary
+*.png binary
+*.mp4 binary
